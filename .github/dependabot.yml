@@ -6,8 +6,14 @@ updates:
       interval: weekly
     open-pull-requests-limit: 10
     groups:
+      # Minor and patch development updates share one PR; majors arrive alone
+      # so a breaking toolchain upgrade (TypeScript, tsup, vitest) never hides
+      # behind routine bumps and never blocks them.
       dev-dependencies:
         dependency-type: development
+        update-types:
+          - minor
+          - patch
 
   - package-ecosystem: github-actions
     directory: "/"
