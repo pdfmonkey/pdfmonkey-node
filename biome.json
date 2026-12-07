@@ -24,6 +24,6 @@
     }
   },
   "files": {
-    "includes": ["**", "!!**/.changeset"]
+    "includes": ["**", "!!**/.changeset", "!**/*.md"]
   }
 }
